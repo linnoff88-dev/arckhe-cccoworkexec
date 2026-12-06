@@ -20,7 +20,7 @@ Playbook de campo para conduzir treinamentos corporativos de Claude Cowork em sa
 
 HTML estático com Tailwind CDN. Sem build step — abre direto no browser ou via GitHub Pages.
 
-Padrão visual: [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-cccoworkexec).
+Padrão visual: [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-cccoworkexec/).
 
 ## Ativar GitHub Pages
 
